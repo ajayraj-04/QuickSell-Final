@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="250" viewBox="0 0 400 250">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e1f5fe"/><stop offset="1" stop-color="#b3e5fc"/></linearGradient></defs>
+  <rect width="400" height="250" fill="url(#bg)"/>
+  <ellipse cx="200" cy="214" rx="140" ry="10" fill="#000" opacity="0.12"/>
+  <path d="M0 150 Q100 120 200 150 T400 140 L400 250 L0 250 Z" fill="#81c784"/>
+  <path d="M0 185 Q120 160 220 185 T400 175 L400 250 L0 250 Z" fill="#66bb6a"/>
+  <circle cx="320" cy="55" r="24" fill="#fff176"/>
+  <polygon points="130,150 150,95 170,150" fill="#2e7d32"/><rect x="146" y="150" width="8" height="18" fill="#6d4c41"/>
+  <rect x="215" y="120" width="6" height="55" fill="#8d6e63"/><rect x="215" y="120" width="86" height="32" rx="3" fill="#fff"/>
+  <text x="258" y="141" font-family="Arial" font-size="13" font-weight="bold" text-anchor="middle" fill="#c62828">FOR SALE</text>
+
+</svg>

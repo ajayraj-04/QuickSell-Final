@@ -1,0 +1,93 @@
+/* css/style.css - navy theme (same look as your running project). Change colours at the top only. */
+:root {
+  --navy: #1E2A6B;
+  --navy-dark: #31566d;
+  --navy-light: #E3E7F5;
+  --page-bg: #edf4f7;
+  --text: #1F2937;
+}
+body { font-family: "Segoe UI", Tahoma, Arial, sans-serif; background: var(--page-bg); color: var(--text);
+       display: flex; flex-direction: column; min-height: 100vh; }   /* keeps footer at the bottom */
+a { color: #3B4FC4; }
+
+/* ---------- Navbar ---------- */
+.main-nav { background: #527d89; padding: 10px 0; box-shadow: 0 3px 12px rgba(0,0,0,.3); }
+.brand { display: flex; align-items: center; gap: 8px; }
+.brand-text { font-size: 22px; font-weight: 700; color: #fff; }
+.brand-text span { color: #fff; }
+.main-nav .nav-link { color: #E5E7EB !important; font-weight: 500; margin-left: 6px; }
+.main-nav .nav-link:hover { color: #fff !important; }
+.main-nav .nav-link.active-link { color: #fff !important; border-bottom: 2px solid #fff; }
+
+/* ---------- Hero ---------- */
+.hero { background: linear-gradient(160deg, var(--navy-dark), #31566d); color: #fff; text-align: center; padding: 90px 0; }
+.hero-title { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: 700; font-size: 3rem; }
+.hero-sub { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: 600; margin-bottom: 24px; }
+.hero .btn-light { color: var(--navy-dark); font-weight: 600; }
+
+/* ---------- Titles ---------- */
+.section-title { color: var(--navy); font-weight: 700; font-style: italic; margin-bottom: 20px; }
+.page-title { color: var(--navy-dark); font-weight: 800; font-style: italic; }
+
+/* ---------- Buttons ---------- */
+.btn-main { background: var(--navy); color: #fff; font-weight: 600; border: none; }
+.btn-main:hover { background: var(--navy-dark); color: #fff; }
+.btn-main-outline { border: 2px solid var(--navy); color: var(--navy); font-weight: 600; background: transparent; }
+.btn-main-outline:hover { background: var(--navy); color: #fff; }
+.btn-accent { background: #0B1220; color: #fff; font-weight: 600; border: none; }
+.btn-accent:hover { background: #000; color: #fff; }
+
+/* ---------- Quick guide cards ---------- */
+.step-card { border: none; border-radius: 14px; box-shadow: 0 2px 10px rgba(0,0,0,.08); background: #EEF0F8; }
+.step-icon { font-size: 40px; margin-bottom: 8px; }
+
+/* ---------- Home category tiles ---------- */
+.cat-tile { display: block; background: #EEF0F8; border-radius: 14px; padding: 16px 6px; text-align: center; text-decoration: none; color: var(--text); font-weight: 600; box-shadow: 0 2px 8px rgba(0,0,0,.08); transition: .2s; }
+.cat-tile:hover { transform: translateY(-4px); background: #fff; color: var(--navy); }
+.cat-tile .emoji { display: block; font-size: 34px; margin-bottom: 4px; }
+
+/* ---------- Product cards ---------- */
+.product-card { border: none; border-radius: 14px; overflow: hidden; background: #EEF0F8; box-shadow: 0 2px 10px rgba(0,0,0,.08); transition: .2s; }
+.product-card:hover { transform: translateY(-5px); box-shadow: 0 8px 20px rgba(0,0,0,.18); }
+.product-img { width: 100%; height: 200px; object-fit: cover; background: var(--navy-light); }
+.badge-dark { display: inline-block; background: #0B1220; color: #fff; font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 4px; }
+.price { color: #3B4A8C; font-weight: 700; font-size: 20px; margin: 0 0 6px; }
+.meta { margin: 0 0 2px; color: #6B7280; font-size: 14px; }
+
+/* ---------- Search box + category icons + type chips ---------- */
+.search-box { background: #EEF0F8; border-radius: 12px; padding: 15px; box-shadow: 0 2px 10px rgba(0,0,0,.06); }
+.search-box .btn-main { background: #000; }
+.cat-bar { display: flex; gap: 10px; overflow-x: auto; padding: 14px 4px; }
+.cat-item { flex: 0 0 auto; width: 92px; text-align: center; text-decoration: none; color: var(--text); background: #EEF0F8; border: 2px solid transparent; border-radius: 12px; padding: 10px 4px; font-size: 13px; font-weight: 600; box-shadow: 0 2px 6px rgba(0,0,0,.08); transition: .2s; }
+.cat-item:hover { background: #fff; color: var(--navy); }
+.cat-item.active { border-color: #0B1220; background: #fff; color: var(--navy-dark); }
+.cat-icon { display: block; font-size: 30px; margin-bottom: 2px; }
+.sub-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 14px; }
+.sub-chip { text-decoration: none; background: #EEF0F8; border: 1px solid var(--navy); color: var(--navy); padding: 5px 16px; border-radius: 20px; font-size: 14px; font-weight: 600; }
+.sub-chip:hover { background: #fff; }
+.sub-chip.active { background: var(--navy); color: #fff; }
+
+/* ---------- Details page ---------- */
+.detail-card, .contact-card { background: #EEF0F8; border-radius: 14px; box-shadow: 0 2px 10px rgba(0,0,0,.1); overflow: hidden; }
+.contact-card { padding: 24px; }
+.detail-img { width: 100%; height: 340px; object-fit: cover; background: var(--navy-light); }
+.tag-inline { background: #0B1220; color: #fff; font-weight: 700; font-size: 12px; padding: 4px 10px; border-radius: 4px; }
+.fact { display: flex; justify-content: space-between; border-bottom: 1px solid #C7CCDD; padding: 8px 0; }
+.fact span { color: #6B7280; }
+
+/* ---------- Forms ---------- */
+.form-card { background: #EEF0F8; border: none; border-radius: 14px; padding: 28px; box-shadow: 0 2px 12px rgba(0,0,0,.1); }
+.form-control, .form-select { background: #F7F8FC; }
+.form-control:focus, .form-select:focus { border-color: var(--navy); box-shadow: 0 0 0 .2rem rgba(30,42,107,.2); }
+.form-card .btn-main { background: var(--navy-dark); }
+#preview { display: none; max-width: 200px; margin-top: 10px; border-radius: 10px; }
+
+/* ---------- My products table ---------- */
+.table-img { width: 60px; height: 50px; object-fit: cover; border-radius: 6px; }
+.status-ok { background: #16A34A; color: #fff; padding: 3px 10px; border-radius: 20px; font-size: 13px; }
+.status-sold { background: #6B7280; color: #fff; padding: 3px 10px; border-radius: 20px; font-size: 13px; }
+
+/* ---------- Footer ---------- */
+.footer { background: #31566d; color: #fff; text-align: center; padding: 15px 0; margin-top: auto; }
+.footer p { font-weight: 600; }
+.container.mt-4:last-of-type, .container.mt-5:last-of-type { margin-bottom: 40px; }
